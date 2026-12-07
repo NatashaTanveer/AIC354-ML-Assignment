@@ -1,7 +1,7 @@
 # AIC354 - Machine Learning Assignment 3
 
-**Student Name:** Rija  
-**Registration No:** SP24-BCS-099
+**Student Name:** Natasha Tanveer  
+**Registration No:** SP24-BCS-123
 
 ## Introduction
 This assignment focuses on Machine Learning algorithms using Python.
